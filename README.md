@@ -42,3 +42,13 @@ mode is available. Design and analysis output is software output for the enginee
 STAAD MCP is a product of the SHMH-MCPs family (Revit MCP,
 Navisworks MCP, ETABS MCP, SAFE MCP, 3ds Max MCP). STAAD.Pro and OpenSTAAD are trademarks of Bentley Systems, Incorporated; STAAD MCP is not affiliated
 with or endorsed by Bentley Systems.
+
+## Install with an AI agent
+
+Claude Code, Codex, Cursor, Gemini CLI, Cline or any AI assistant that can run commands on your Windows PC can install
+STAAD MCP for you, unattended and without administrator rights. Paste this into it:
+
+> Install STAAD MCP on this Windows PC for me, following https://aecomcps.com/install/staad.md. Then tell me what to restart.
+
+The steps it follows are in [llms-install.md](llms-install.md) (also at https://aecomcps.com/install/staad.md). You then
+sign in once in the window that opens and restart your AI assistant.
